@@ -1,0 +1,22 @@
+Circuit: * C:\Users\Muhammet Erbay\Desktop\SEVVAL\2023-2024\spring 23-24\EEE202\lab4\Draft7.asc
+
+.OP point found by inspection.
+
+Date: Tue Apr  2 11:10:40 2024
+Total elapsed time: 0.099 seconds.
+
+tnom = 27
+temp = 27
+method = modified trap
+totiter = 2088
+traniter = 2088
+tranpoints = 1045
+accept = 1045
+rejected = 0
+matrix size = 5
+fillins = 0
+solver = Normal
+Avg thread counts: 2.3/3.6/3.6/2.3
+Matrix Compiler1:       9 opcodes  0.3/[0.1]/0.5
+Matrix Compiler2: off  [0.1]/0.2/0.4
+
